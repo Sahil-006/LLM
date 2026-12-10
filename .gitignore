@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local AI models
+models/
+
+# Personal databases
+*.db
+*.db-wal
+*.db-shm
+
+# Environment variables
+.env
+.env.*
+
+# VS Code settings
+.vscode/

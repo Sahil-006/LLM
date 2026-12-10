@@ -1,0 +1,14 @@
+ollama>=0.5
+faster-whisper>=1.0
+openwakeword>=0.6
+onnxruntime
+fastembed
+sounddevice
+numpy
+pyttsx3
+comtypes
+psutil
+pyautogui
+rich
+# Optional, for a much more natural voice:
+# piper-tts
